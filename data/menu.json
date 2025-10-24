@@ -1,0 +1,60 @@
+{
+  "cafe_name": "Cafe & bäckerei",
+  "menu_categories": [
+    {
+      "category": "Kaffee & Espresso",
+      "items": [
+        {"name": "Espresso", "price": "2.50€", "description": "Klassischer italienischer Espresso"},
+        {"name": "Cappuccino", "price": "3.50€", "description": "Mit cremigem Milchschaum"},
+        {"name": "Latte Macchiato", "price": "3.80€", "description": "Geschichteter Kaffeegenuss"},
+        {"name": "Americano", "price": "3.00€", "description": "Espresso mit heißem Wasser"},
+        {"name": "Flat White", "price": "3.90€", "description": "Australischer Klassiker"}
+      ]
+    },
+    {
+      "category": "Tee & Heiße Getränke",
+      "items": [
+        {"name": "Schwarzer Tee", "price": "2.80€", "description": "Verschiedene Sorten"},
+        {"name": "Grüner Tee", "price": "3.00€", "description": "Premium japanischer Tee"},
+        {"name": "Kräutertee", "price": "2.80€", "description": "Bio-Kräutermischungen"},
+        {"name": "Chai Latte", "price": "3.80€", "description": "Würzig und cremig"},
+        {"name": "Heiße Schokolade", "price": "3.50€", "description": "Hausgemachte Rezeptur"}
+      ]
+    },
+    {
+      "category": "Frühstück",
+      "items": [
+        {"name": "Croissant", "price": "2.50€", "description": "Frisch gebacken"},
+        {"name": "Butter Brezel", "price": "2.80€", "description": "Traditionelle Laugenbrezel"},
+        {"name": "Frühstücksplatte", "price": "8.90€", "description": "Brötchen, Aufschnitt, Käse, Marmelade"},
+        {"name": "Müsli", "price": "5.50€", "description": "Mit frischem Obst und Joghurt"},
+        {"name": "Rührei auf Toast", "price": "6.50€", "description": "Mit Bio-Eiern"}
+      ]
+    },
+    {
+      "category": "Backwaren",
+      "items": [
+        {"name": "Apfelstrudel", "price": "3.80€", "description": "Hausgemacht mit Vanillesauce"},
+        {"name": "Käsekuchen", "price": "3.50€", "description": "Berliner Rezept"},
+        {"name": "Schokoladenkuchen", "price": "3.90€", "description": "Saftig und reichhaltig"},
+        {"name": "Bienenstich", "price": "3.60€", "description": "Mit Mandelkaramell"},
+        {"name": "Obsttarte", "price": "4.20€", "description": "Saisonal wechselnd"}
+      ]
+    },
+    {
+      "category": "Mittagessen",
+      "items": [
+        {"name": "Quiche Lorraine", "price": "7.50€", "description": "Mit Salat"},
+        {"name": "Panini", "price": "6.90€", "description": "Verschiedene Varianten"},
+        {"name": "Suppe des Tages", "price": "5.50€", "description": "Mit Brot"},
+        {"name": "Salat", "price": "7.90€", "description": "Frisch und knackig"},
+        {"name": "Flammkuchen", "price": "8.50€", "description": "Elsässer Art"}
+      ]
+    }
+  ],
+  "special_notes": [
+    "Vegane Milchalternativen verfügbar",
+    "Glutenfreie Optionen auf Anfrage",
+    "Saisonale Spezialitäten wechseln regelmäßig"
+  ]
+}

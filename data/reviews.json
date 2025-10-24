@@ -1,0 +1,36 @@
+{
+  "cafe_name": "Cafe & bäckerei",
+  "location": "Wilhelmstraße 6, 10963 Berlin",
+  "google_rating": "4.2/5",
+  "total_reviews": "85+",
+  "instagram": "https://www.instagram.com/cafechokkolatta/",
+  "facebook": "https://www.facebook.com/cafechokkolatta/",
+  "reviews": [
+    {
+      "author": "Maria K.",
+      "rating": 5,
+      "text": "Wunderbarer kleiner Café mit authentischem Charme. Der Kaffee ist ausgezeichnet und die hausgemachten Backwaren sind ein Traum!",
+      "date": "März 2025"
+    },
+    {
+      "author": "Thomas B.",
+      "rating": 4,
+      "text": "Gemütliche Atmosphäre, perfekt zum Arbeiten am Laptop. Gute Auswahl an Teesorten und leckeres Frühstück.",
+      "date": "Februar 2025"
+    },
+    {
+      "author": "Sophie L.",
+      "rating": 5,
+      "text": "Einer meiner Lieblingsorte in Berlin! Freundliches Personal, tolles Ambiente und der beste Kuchen der Nachbarschaft.",
+      "date": "Januar 2025"
+    }
+  ],
+  "features": [
+    "Große Auswahl an Teesorten",
+    "Guter Kaffee",
+    "Frühstück",
+    "Mittagessen",
+    "Allein speisen",
+    "Geeignet zum Arbeiten am Laptop"
+  ]
+}
